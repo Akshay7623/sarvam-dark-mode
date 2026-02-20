@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Sarvam Indus Dark Mode",
+  "version": "1.1",
+  "icons": {
+    "16": "icons/16x16.png",
+    "48": "icons/48x48.png",
+    "128": "icons/128x128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/16x16.png",
+      "48": "icons/48x48.png"
+    }
+  },
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://indus.sarvam.ai/*"],
+      "css": ["styles.css"],
+      "js": ["content.js"]
+    }
+  ]
+}

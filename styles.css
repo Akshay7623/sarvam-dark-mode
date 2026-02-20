@@ -1,0 +1,49 @@
+html.sarvam-dark-mode {
+    filter: invert(1) hue-rotate(180deg) !important;
+    background-color: #000 !important;
+}
+
+html.sarvam-dark-mode img, 
+html.sarvam-dark-mode video,
+html.sarvam-dark-mode canvas {
+    filter: invert(1) hue-rotate(180deg) !important;
+}
+
+#sarvam-dark-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 2147483647;
+    padding: 8px 16px;
+    background-color: #000000; /* Match the black text in logo */
+    color: #FFFFFF;
+    border: none;
+    border-radius: 4px; /* Slightly rounded corners for a modern look */
+    cursor: pointer;
+    font-family: "Inter", "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase; /* Match the ALL CAPS in the image */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.2s ease;
+}
+
+#sarvam-dark-toggle::after {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background-color: #FF7043; /* The signature orange color */
+    display: inline-block;
+}
+
+#sarvam-dark-toggle:hover {
+    background-color: #333333;
+}
+
+html.sarvam-dark-mode #sarvam-dark-toggle {
+    filter: invert(1) hue-rotate(180deg);
+}
