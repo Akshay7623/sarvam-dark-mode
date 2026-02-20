@@ -9,7 +9,9 @@ A lightweight Chrome Extension that adds a professional Dark Mode (Black Mode) t
 ## Installation
 
 1. Clone this repo.
+  ```bash
    git clone https://github.com/Akshay7623/sarvam-dark-mode
-2. Open `chrome://extensions/` in Chrome.
-3. Enable **Developer mode**.
-4. Click **Load unpacked** and select this folder. -> sarvam-dark-mode
+```
+3. Open `chrome://extensions/` in Chrome.
+4. Enable **Developer mode**.
+5. Click **Load unpacked** and select this folder. -> sarvam-dark-mode
